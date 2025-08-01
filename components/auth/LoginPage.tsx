@@ -28,11 +28,11 @@ const LoginPage: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gray-100 flex flex-col justify-center items-center p-4">
+    <div className="h-full bg-gray-100 flex flex-col justify-center items-center p-4">
       <div className="max-w-md w-full">
         <div className="text-center mb-8">
             <h1 className="text-4xl font-bold text-gray-800 tracking-tight">El Guardián del Español</h1>
-            <p className="mt-2 text-lg text-gray-600">Un viaje interactivo por las dudas de Seco</p>
+            <p className="mt-2 text-lg text-gray-600">Un viaje interactivo por las dudas de nuestro idioma</p>
         </div>
         <Card className="p-8">
           <h2 className="text-2xl font-bold text-center text-gray-900 mb-6">Iniciar sesión</h2>

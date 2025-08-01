@@ -1,6 +1,6 @@
 {
   "name": "El Guardián del Español",
-  "description": "Una aplicación web interactiva basada en el 'Diccionario de dudas y dificultades del español' de Manuel Seco. Permite a los usuarios explorar y comprender las complejidades del español de forma dinámica y accesible, fomentando la mejora continua en el uso del idioma.",
+  "description": "Una aplicación web interactiva que permite a los usuarios explorar y comprender las complejidades del español de forma dinámica y accesible, fomentando la mejora continua en el uso del idioma.",
   "requestFramePermissions": [],
   "prompt": ""
 }

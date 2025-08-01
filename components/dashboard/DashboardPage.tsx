@@ -34,7 +34,7 @@ const DashboardPage: React.FC = () => {
   const allowedDemoModules = ['fonetica', 'morfologia'];
 
   return (
-    <div className="min-h-screen bg-gray-100">
+    <div className="bg-gray-100">
       <header className="bg-white shadow-sm">
         <div className="max-w-7xl mx-auto py-4 px-4 sm:px-6 lg:px-8 flex justify-between items-center">
           <div>
