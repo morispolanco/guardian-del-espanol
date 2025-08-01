@@ -46,7 +46,13 @@ const WrittenExercise: React.FC<WrittenExerciseProps> = ({ module }) => {
     setError('');
     setFeedback('');
     try {
-      const validationFeedback = await validateWrittenExercise(exerciseText, correction);
+      let validationFeedback = await validateWrittenExercise(exerciseText, correction);
+      
+      // Replace list item asterisks with dashes
+      validationFeedback = validationFeedback.replace(/^\s*\*\s/gm, '- ');
+      // Remove all remaining asterisks and all hashtags
+      validationFeedback = validationFeedback.replace(/[*#]/g, '');
+
       setFeedback(validationFeedback);
       updateUserProgress(module.id, { exerciseCompleted: true });
     } catch (err: any) {
